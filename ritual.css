@@ -52,16 +52,16 @@
 .rt-back svg{width:88%;height:91%;opacity:.95}
 .rt-front{transform:rotateY(180deg);color:#4a0d17;background:radial-gradient(ellipse at 50% 22%,#f7ecd2,#d8c49a 70%,#b59a68);display:grid;place-items:center;border-color:#f8e3ab}
 .rt-front svg{width:86%;height:auto}
-.rt-front b{position:absolute;top:5%;left:0;right:0;text-align:center;font:600 11px/1 var(--serif);letter-spacing:.14em;opacity:.7}
+.rt-front b{position:absolute;top:5%;left:0;right:0;text-align:center;font:400 11px/1 var(--title, "Cactus Classical Serif", serif);letter-spacing:.14em;opacity:.7}
 .rt-glow{position:absolute;inset:-26%;pointer-events:none;border-radius:50%;opacity:0;transform:scale(.7);
  background:radial-gradient(circle,rgba(246,214,140,.55) 0,rgba(170,30,52,.42) 38%,transparent 66%);animation:rt-glow 1.5s ease-out calc(1.55s + var(--i)*.12s) forwards}
 @keyframes rt-glow{0%{opacity:0;transform:scale(.7)}35%{opacity:1;transform:scale(1.05)}100%{opacity:.5;transform:scale(1)}}
-.rt-label{position:absolute;left:0;right:0;text-align:center;top:var(--labTop);opacity:0;color:#f3dba8;font-family:"Noto Serif TC",serif;
+.rt-label{position:absolute;left:0;right:0;text-align:center;top:var(--labTop);opacity:0;color:#f3dba8;font-family:var(--title, "Cactus Classical Serif"),serif;font-weight:400;font-synthesis:none;
  animation:rt-fade .6s ease-out calc(2.1s + var(--i)*.12s) forwards;pointer-events:none}
 .rt-label b{display:block;font-weight:600;font-size:clamp(15px,4.3vw,22px);letter-spacing:.2em;text-shadow:0 0 12px rgba(236,201,130,.6)}
 .rt-label i{display:block;font-style:normal;font-family:"Cinzel",Georgia,serif;font-size:11px;opacity:.7;letter-spacing:.08em;margin-top:3px}
 /* reveal flash */
 .rt-flash{position:absolute;inset:0;pointer-events:none;opacity:0;background:radial-gradient(circle at 50% 48%,#fff6d8 0,rgba(246,220,150,.75) 24%,rgba(158,26,47,.38) 60%,transparent 85%);animation:rt-flash .55s ease-out 1.75s forwards}
 @keyframes rt-flash{0%{opacity:0}28%{opacity:.78}100%{opacity:0}}
-.rt-skip{position:absolute;bottom:max(18px,env(safe-area-inset-bottom));left:0;right:0;text-align:center;color:#b9a77e;font:11px/1 var(--serif);letter-spacing:.2em;opacity:0;animation:rt-fade .6s ease-out 1s forwards;pointer-events:none}
+.rt-skip{position:absolute;bottom:max(18px,env(safe-area-inset-bottom));left:0;right:0;text-align:center;color:#b9a77e;font:700 11px/1 var(--serif, "LXGW WenKai TC", serif);letter-spacing:.2em;opacity:0;animation:rt-fade .6s ease-out 1s forwards;pointer-events:none}
 @media(prefers-reduced-motion:reduce){.rt{display:none!important}}
